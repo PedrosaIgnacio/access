@@ -6,6 +6,7 @@ type AppLayoutProps = {
 };
 
 export const AppLayout: FC<AppLayoutProps> = ({ children }) => {
+  console.log('Hola')
   return (
     <div className="flex flex-col w-full min-h-screen">
       <AppFrame />
